@@ -1,3 +1,5 @@
+![LuceOmbraLab](luceombralab_cover.jpg)
+
 # PI Studio
 
 **A creative studio app for writers, photographers and storytellers.**
