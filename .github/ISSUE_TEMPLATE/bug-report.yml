@@ -3,49 +3,10 @@ description: Something in PI Studio did not work as expected
 title: "[Problem]: "
 labels: ["bug"]
 body:
-    - type: markdown
-    attributes:
-      value: |
-        Thanks for helping improve PI Studio. Please describe the problem as clearly as you can.
-    - type: textarea
-    id: what-happened
-    attributes:
-      label: What happened?
-      placeholder: Describe the problem
-    validations:
-      required: true
-    - type: textarea
-    id: expected
-    attributes:
-      label: What did you expect to happen?
-    validations:
-      required: true
-    - type: textarea
-    id: steps
-    attributes:
-      label: What were you doing when it happened?
-      description: For example, which screen you were on and what you tapped or clicked
-      placeholder: "1. I opened... 2. I tapped... 3. Then..."
-    validations:
-      required: true
-    - type: dropdown
-    id: device
-    attributes:
-      label: What device were you using?
-      options:
-                - Phone
-                - Tablet
-                - Computer
-    validations:
-      required: true
-    - type: input
-    id: browser
-    attributes:
-      label: Browser, if you know it
-      placeholder: Chrome, Safari, Firefox...
-    - type: textarea
-    id: screenshot
-    attributes:
-      label: Screenshot
-      description: You can drag an image into this box
-      placeholder: Drag a screenshot here, if you have one
+- {type: markdown, attributes: {value: "Thanks for helping improve PI Studio. Please describe the problem as clearly as you can."}}
+- {type: textarea, id: what-happened, attributes: {label: "What happened?", placeholder: "Describe the problem"}, validations: {required: true}}
+- {type: textarea, id: expected, attributes: {label: "What did you expect to happen?"}, validations: {required: true}}
+- {type: textarea, id: steps, attributes: {label: "What were you doing when it happened?", description: "For example, which screen you were on and what you tapped or clicked", placeholder: "1. I opened... 2. I tapped... 3. Then..."}, validations: {required: true}}
+- {type: dropdown, id: device, attributes: {label: "What device were you using?", options: [Phone, Tablet, Computer]}, validations: {required: true}}
+- {type: input, id: browser, attributes: {label: "Browser, if you know it", placeholder: "Chrome, Safari, Firefox..."}}
+- {type: textarea, id: screenshot, attributes: {label: "Screenshot", description: "You can drag an image into this box", placeholder: "Drag a screenshot here, if you have one"}}
