@@ -29,7 +29,7 @@ PI Studio is my first app. I am developing it myself, following the feedback of 
 
 If something does not work, confuses you, or could be better, please tell me:
 
-**[Report a problem or suggest an improvement](https://github.com/marcopasqualimp-wq/pi-studio/issues/new)**
+**[Report a problem](https://github.com/marcopasqualimp-wq/pi-studio/issues/new?template=bug-report.yml)** · **[Suggest an improvement](https://github.com/marcopasqualimp-wq/pi-studio/issues/new?template=feature-request.yml)**
 
 Your feedback helps decide what PI Studio becomes next.
 
