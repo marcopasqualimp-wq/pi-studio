@@ -4,6 +4,10 @@
 
 **A creative studio app for writers, photographers and storytellers.**
 
+### [▶ Open PI Studio](https://pi-studio-385002879229.europe-west1.run.app)
+
+Free to use for your creative projects. No installation needed.
+
 PI Studio helps you build stories from the inside: characters, places, chapters, scenes and images, all connected in one creative workspace.
 
 It was born from a simple need. I wanted to create a story, and I needed a place where its world could grow without getting lost in scattered notes, folders and prompts.
@@ -34,6 +38,9 @@ Your feedback helps decide what PI Studio becomes next.
 PI Studio is free to use for your creative projects.
 
 If it helps you create, you can support its development with a coffee. Every contribution helps cover development costs and gives me more time to improve it.
+
+
+**[☕ Support PI Studio with a coffee](https://buymeacoffee.com/marcopasqu9)**
 
 ## About the creator
 
