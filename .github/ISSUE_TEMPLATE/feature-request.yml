@@ -3,40 +3,8 @@ description: An idea to make PI Studio better or easier to use
 title: "[Idea]: "
 labels: ["enhancement"]
 body:
-    - type: markdown
-    attributes:
-      value: |
-        Thanks for helping PI Studio grow. Tell me your idea in your own words.
-    - type: textarea
-    id: idea
-    attributes:
-      label: What is your idea?
-      placeholder: Describe the improvement you would like
-    validations:
-      required: true
-    - type: textarea
-    id: why
-    attributes:
-      label: Why would this help you?
-      placeholder: What would become easier, faster or more enjoyable?
-    validations:
-      required: true
-    - type: dropdown
-    id: where
-    attributes:
-      label: Where in PI Studio?
-      options:
-                - Characters
-                - Places and worlds
-                - Chapters and writing
-                - Images
-                - Motion
-                - AI models and settings
-                - General, or not sure
-    validations:
-      required: true
-    - type: textarea
-    id: example
-    attributes:
-      label: Example, if you have one
-      placeholder: You can describe an example or drag a screenshot here
+- {type: markdown, attributes: {value: "Thanks for helping PI Studio grow. Tell me your idea in your own words."}}
+- {type: textarea, id: idea, attributes: {label: "What is your idea?", placeholder: "Describe the improvement you would like"}, validations: {required: true}}
+- {type: textarea, id: why, attributes: {label: "Why would this help you?", placeholder: "What would become easier, faster or more enjoyable?"}, validations: {required: true}}
+- {type: dropdown, id: where, attributes: {label: "Where in PI Studio?", options: [Characters, "Places and worlds", "Chapters and writing", Images, Motion, "AI models and settings", "General, or not sure"]}, validations: {required: true}}
+- {type: textarea, id: example, attributes: {label: "Example, if you have one", placeholder: "You can describe an example or drag a screenshot here"}}
